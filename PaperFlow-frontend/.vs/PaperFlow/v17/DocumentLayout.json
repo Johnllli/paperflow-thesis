@@ -3,6 +3,10 @@
   "WorkspaceRootPath": "G:\\project\\paperflow-thesis\\PaperFlow-frontend\\",
   "Documents": [
     {
+      "AbsoluteMoniker": "D:0:0:{D2FAC301-B7EF-448E-84F7-4E18C60D1778}|PaperFlow\\PaperFlow.csproj|g:\\project\\paperflow-thesis\\paperflow-frontend\\paperflow\\paperflow.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{D2FAC301-B7EF-448E-84F7-4E18C60D1778}|PaperFlow\\PaperFlow.csproj|solutionrelative:paperflow\\paperflow.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{D2FAC301-B7EF-448E-84F7-4E18C60D1778}|PaperFlow\\PaperFlow.csproj|g:\\project\\paperflow-thesis\\paperflow-frontend\\paperflow\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
       "RelativeMoniker": "D:0:0:{D2FAC301-B7EF-448E-84F7-4E18C60D1778}|PaperFlow\\PaperFlow.csproj|solutionrelative:paperflow\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
     },
@@ -18,7 +22,7 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 4,
+          "SelectedChildIndex": 3,
           "Children": [
             {
               "$type": "Bookmark",
@@ -34,20 +38,32 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 0,
+              "Title": "PaperFlow",
+              "DocumentMoniker": "G:\\project\\paperflow-thesis\\PaperFlow-frontend\\PaperFlow\\PaperFlow.csproj",
+              "RelativeDocumentMoniker": "PaperFlow\\PaperFlow.csproj",
+              "ToolTip": "G:\\project\\paperflow-thesis\\PaperFlow-frontend\\PaperFlow\\PaperFlow.csproj",
+              "RelativeToolTip": "PaperFlow\\PaperFlow.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-11-28T13:07:21.564Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
               "Title": "MainWindow.xaml.cs",
               "DocumentMoniker": "G:\\project\\paperflow-thesis\\PaperFlow-frontend\\PaperFlow\\MainWindow.xaml.cs",
               "RelativeDocumentMoniker": "PaperFlow\\MainWindow.xaml.cs",
               "ToolTip": "G:\\project\\paperflow-thesis\\PaperFlow-frontend\\PaperFlow\\MainWindow.xaml.cs",
               "RelativeToolTip": "PaperFlow\\MainWindow.xaml.cs",
-              "ViewState": "AgIAAP4BAAAAAAAAAAAswAwCAAA2AAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAJAAAAArAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-01T15:04:45.795Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-11-01T15:04:45.795Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 1,
               "Title": "MainWindow.xaml",
               "DocumentMoniker": "G:\\project\\paperflow-thesis\\PaperFlow-frontend\\PaperFlow\\MainWindow.xaml",
               "RelativeDocumentMoniker": "PaperFlow\\MainWindow.xaml",

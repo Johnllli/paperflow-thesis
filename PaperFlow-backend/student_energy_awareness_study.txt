@@ -1,0 +1,19 @@
+Student Energy Awareness Study
+This is a fictional document created for testing PaperFlow. All measurements and findings are invented.
+
+Purpose
+The study examined whether a two-week information campaign improved knowledge about electricity use among residents of the West Residence Hall at Cedar University.
+
+Method
+Researchers used anonymous online questionnaires before and after the campaign. Posters and weekly emails explained switching off unused lights and avoiding unnecessary standby use. Eighty residents answered the first questionnaire and 65 answered the second. Responses were not linked to individuals. Participation was voluntary, and there was no control residence hall. No interviews were conducted and no equipment was replaced.
+
+Results
+The questionnaire contained five knowledge questions. Average scores increased from 2.8 to 4.1 out of five, an increase of 1.3 points. Before the campaign, 32 of 80 respondents said they always switched off lights when leaving a shared room. Afterward, 39 of 65 reported this habit. These proportions were 40 percent and 60 percent.
+
+Electricity use was not measured. The results therefore provide no measured kWh reduction or electricity cost savings. Reported habits may differ from actual behavior.
+
+Costs
+The campaign cost 160 euros for poster printing and design. Emails used the existing university system. Two student volunteers distributed posters and collected responses. Their time was not given a financial value. No payback period was calculated.
+
+Limitations and conclusion
+Fewer residents answered the second questionnaire, and the groups may have differed. The findings do not prove that the campaign caused the differences. Researchers recommended combining questionnaires with meter readings and anonymous participant codes in a future study. The report does not give participants' ages, the electricity price, or carbon dioxide savings.

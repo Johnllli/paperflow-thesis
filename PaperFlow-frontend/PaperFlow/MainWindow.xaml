@@ -7,7 +7,9 @@
         mc:Ignorable="d"
         Title="PaperFlow" Height="650" Width="1000"
         Background="{DynamicResource BgColor}"
-        Foreground="{DynamicResource InkColor}">
+        Foreground="{DynamicResource InkColor}"
+        FontFamily="Segoe UI"
+        FontSize="20">
 
     <Window.Resources>
         <Style x:Key="ThemeSegmentStyle" TargetType="RadioButton">
@@ -82,13 +84,13 @@
                             <RadioButton Content="Day"
                                  GroupName="PaperFlowTheme"
                                  IsChecked="True"
-                                 Style="{StaticResource ThemeSegmentStyle}"/>
+                                 Style="{StaticResource ThemeSegmentStyle}" FontSize="18"/>
 
                             <RadioButton Content="Night"
                                  GroupName="PaperFlowTheme"
                                  Checked="NightThemeButton_Checked"
                                  Unchecked="NightThemeButton_Unchecked"
-                                 Style="{StaticResource ThemeSegmentStyle}"/>       
+                                 Style="{StaticResource ThemeSegmentStyle}" FontSize="18"/>       
                         </StackPanel>
                     </Border>
 
@@ -151,7 +153,7 @@
                                   VerticalScrollBarVisibility="Auto"
                                   HorizontalScrollBarVisibility="Disabled"> 
                         <StackPanel x:Name="ChatMessagePanel" MaxWidth="760" 
-                                    HorizontalAlignment="Center"/>
+                                    HorizontalAlignment="Stretch"/>
                     </ScrollViewer>
                     
                         <!--Input Area-->

@@ -1,0 +1,19 @@
+Campus Lighting Study
+This is a fictional document created for testing PaperFlow. All measurements and findings are invented.
+
+Purpose
+The study examined electricity use before and after replacing fluorescent lamps with LED lamps in six classrooms in the East Teaching Building at Cedar University.
+
+Method
+Researchers measured the same classrooms for four weeks before replacement and four weeks afterward. The total observation period was eight weeks. Separate lighting meters recorded electricity use every 15 minutes. Scheduled lighting hours stayed the same. Computers, heating, and ventilation were excluded. There was no separate control group.
+
+Results
+The six classrooms together used 1,200 kWh in the four-week baseline period and 780 kWh in the four-week LED period. Consumption decreased by 420 kWh, or 35 percent. The report does not provide individual classroom readings.
+
+After replacement, 48 students completed feedback forms. Thirty-eight found the lighting comfortable, six were neutral, and four reported glare near the windows. These opinions were not used to calculate electricity savings.
+
+Costs
+Lamps and installation cost 2,100 euros. At an assumed electricity price of 0.25 euros per kWh, the measured reduction represents 105 euros over four weeks. Annual savings and payback time were not calculated because room use changes during holidays.
+
+Limitations and conclusion
+Daylight and changes in switch use could have affected consumption. The study covered one building and a short period. Researchers recommended longer monitoring across several buildings and checking glare near windows. The report does not state the lamp manufacturer or any reduction in carbon dioxide emissions.

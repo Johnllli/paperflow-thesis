@@ -139,6 +139,14 @@ namespace PaperFlow
                 Margin = new Thickness(0, 0, 0, 10)
             };
 
+            bool isUser = speaker == "You";
+
+            bubble.HorizontalAlignment = isUser
+                ? HorizontalAlignment.Right
+                : HorizontalAlignment.Left;
+
+            bubble.MaxWidth = 600;
+
             bubble.SetResourceReference(Border.BackgroundProperty, "PanelColor");
             text.SetResourceReference(TextBlock.ForegroundProperty, "InkColor");
 
@@ -475,8 +483,7 @@ namespace PaperFlow
             }
         }
 
-        private void DocumentSearch_TextChanged(
-    object sender, TextChangedEventArgs e)
+        private void DocumentSearch_TextChanged(object sender, TextChangedEventArgs e)
         {
             if (PickerDocumentList.ItemsSource is null)
             {

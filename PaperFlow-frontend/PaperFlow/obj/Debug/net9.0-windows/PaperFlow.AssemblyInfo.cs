@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("PaperFlow")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+381acf647f62f12c6bf7033407be6a0ec277e00b")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+17e4dd92a2b6586eced94c72564b0b006d472e7f")]
 [assembly: System.Reflection.AssemblyProductAttribute("PaperFlow")]
 [assembly: System.Reflection.AssemblyTitleAttribute("PaperFlow")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
